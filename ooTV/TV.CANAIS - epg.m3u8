@@ -327,6 +327,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81590.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/30077.ts
 #EXTINF:-1 tvg-id="Espn6.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp" group-title="ESPORTES | ESPN" tvg-type="live",ESPN 6
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30077.ts
+#EXTINF:-1 tvg-id="Espn6.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp" group-title="ESPORTES | ESPN" tvg-type="live",ESPN 6
+https://xflex.top/live/14751258/216216216c/1206.ts
+#EXTINF:-1 tvg-id="Espn6.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp" group-title="ESPORTES | ESPN" tvg-type="live",ESPN 6
+https://xflex.top/live/14751258/216216216c/1208.ts
+#EXTINF:-1 tvg-id="Espn6.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp" group-title="ESPORTES | ESPN" tvg-type="live",ESPN 6
+https://xflex.top/live/14751258/216216216c/1209.ts
 #EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="PREMIERE CLUBES FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" group-title="ESPORTES | PREMIERE" tvg-type="live",Premiere Clubes
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/125438.ts
 #EXTINF:-1 tvg-id="PremiereClubes.br" tvg-logo="https://i.imgur.com/T6VmjYB.png" group-title="ESPORTES | PREMIERE" tvg-type="live",Premiere Clubes
@@ -1093,6 +1099,10 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583666.m3u8
 http://dorencdn.online:80/live/43663121/43491296/1583667.ts
 #EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon/68273553631.png" group-title="ESPORTES | NBA / NFL" tvg-type="live",US | NFL NOW
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583667.m3u8
+#EXTINF:-1 tvg-id="NBA.League.Pass.10.us2" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="ESPORTES | NBA / NFL" tvg-type="live",NBA League Pass 10
+http://dorencdn.online:80/live/43663121/43491296/1781255.ts
+#EXTINF:-1 tvg-id="NBA.League.Pass.10.us2" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="ESPORTES | NBA / NFL" tvg-type="live",NBA League Pass 10
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1781255.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/prime-video.png" group-title="ESPORTES | PPV" tvg-type="live",Amazon Prime Video 01
 https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%20TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/prime-video.png" group-title="ESPORTES | PPV" tvg-type="live",Amazon Prime Video 02
@@ -1111,14 +1121,26 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295679.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/275100.ts
 #EXTINF:-1 tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 01
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275100.ts
+#EXTINF:-1 tvg-name="CANAL GOAT 01" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 01
+http://dorencdn.online:80/live/43663121/43491296/2294439.ts
+#EXTINF:-1 tvg-name="CANAL GOAT 01" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294439.m3u8
 #EXTINF:-1 tvg-name="CANAL GOAT 02" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 02
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/289540.ts
 #EXTINF:-1 tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 02
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/289540.ts
+#EXTINF:-1 tvg-name="CANAL GOAT 02" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 02
+http://dorencdn.online:80/live/43663121/43491296/2294440.ts
+#EXTINF:-1 tvg-name="CANAL GOAT 02" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294440.m3u8
 #EXTINF:-1 tvg-name="CANAL GOAT 03" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 03
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/289541.ts
 #EXTINF:-1 tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 03
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/289541.ts
+#EXTINF:-1 tvg-name="CANAL GOAT 03" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 03
+http://dorencdn.online:80/live/43663121/43491296/2294441.ts
+#EXTINF:-1 tvg-name="CANAL GOAT 03" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGoatFast.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294441.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CAZE TV FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/245797.ts
 #EXTINF:-1 tvg-id="CazeTV.br" tvg-name="CAZE TV FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp" group-title="ESPORTES | PPV" tvg-type="live",CAZE TV FHD
@@ -1241,6 +1263,100 @@ https://live.lixe.net/hls/g3/TNT%20SPORTS%202%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TNT%20SPORTS%203%20TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="ESPORTES | PPV" tvg-type="live",TNT Sports 03
 https://live.lixe.net/hls/g3/TNT%20SPORTS%204%20TV/index.m3u8
+#EXTINF:-1 tvg-id="DAZN.3.pt" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="ESPORTES | PPV" tvg-type="live",DAZN 3
+http://dorencdn.online:80/live/43663121/43491296/922591.ts
+#EXTINF:-1 tvg-id="DAZN.3.pt" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="ESPORTES | PPV" tvg-type="live",DAZN 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922591.m3u8
+#EXTINF:-1 tvg-id="DAZN.3.pt" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="ESPORTES | PPV" tvg-type="live",DAZN 3
+https://xflex.top/live/14751258/216216216c/1135.m3u8
+#EXTINF:-1 tvg-id="DAZN.4.pt" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="ESPORTES | PPV" tvg-type="live",DAZN 4
+http://dorencdn.online:80/live/43663121/43491296/922592.ts
+#EXTINF:-1 tvg-id="DAZN.4.pt" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="ESPORTES | PPV" tvg-type="live",DAZN 4
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922592.m3u8
+#EXTINF:-1 tvg-id="DAZN.4.pt" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="ESPORTES | PPV" tvg-type="live",DAZN 4
+https://xflex.top/live/14751258/216216216c/1136.m3u8
+#EXTINF:-1 tvg-logo="https://ligafutsal.com.br/wp-content/uploads/2016/06/logo_antigo_ligafutsal-1.png" group-title="ESPORTES | PPV" tvg-type="live",Liga Futsal
+http://dorencdn.online:80/live/43663121/43491296/922628.ts
+#EXTINF:-1 tvg-logo="https://ligafutsal.com.br/wp-content/uploads/2016/06/logo_antigo_ligafutsal-1.png" group-title="ESPORTES | PPV" tvg-type="live",Liga Futsal
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922628.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lAnRV6U.jpeg" group-title="ESPORTES | PPV" tvg-type="live",LaLiga TV
+http://dorencdn.online:80/live/43663121/43491296/1108705.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lAnRV6U.jpeg" group-title="ESPORTES | PPV" tvg-type="live",LaLiga TV
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108705.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 01
+http://dorencdn.online:80/live/43663121/43491296/1108725.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108725.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 02
+http://dorencdn.online:80/live/43663121/43491296/1108726.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108726.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 03
+http://dorencdn.online:80/live/43663121/43491296/1108727.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108727.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 04
+http://dorencdn.online:80/live/43663121/43491296/1108728.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108728.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 05
+http://dorencdn.online:80/live/43663121/43491296/1108729.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="ESPORTES | PPV" tvg-type="live",Nordeste FC 05
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108729.m3u8
+#EXTINF:-1 tvg-id="sportynet2.br" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 2
+http://dorencdn.online:80/live/43663121/43491296/1109257.ts
+#EXTINF:-1 tvg-id="sportynet2.br" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109257.m3u8
+#EXTINF:-1 tvg-id="sportynet3.br" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 3
+http://dorencdn.online:80/live/43663121/43491296/1109258.ts
+#EXTINF:-1 tvg-id="sportynet3.br" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109258.m3u8
+#EXTINF:-1 tvg-id="sportynet3.br" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 3
+https://xflex.top/live/14751258/216216216c/2044.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 4
+http://dorencdn.online:80/live/43663121/43491296/1109259.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="ESPORTES | PPV" tvg-type="live",SportyNet 4
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109259.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 04
+http://dorencdn.online:80/live/43663121/43491296/2294442.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294442.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 05
+http://dorencdn.online:80/live/43663121/43491296/2294443.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="ESPORTES | PPV" tvg-type="live",CANAL GOAT 05
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294443.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="ESPORTES | PPV" tvg-type="live",Apple TV 02
+http://dorencdn.online:80/live/43663121/43491296/2295680.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="ESPORTES | PPV" tvg-type="live",Apple TV 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295680.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="ESPORTES | PPV" tvg-type="live",Apple TV 03
+http://dorencdn.online:80/live/43663121/43491296/2295681.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="ESPORTES | PPV" tvg-type="live",Apple TV 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295681.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="ESPORTES | PPV" tvg-type="live",Apple TV 04
+http://dorencdn.online:80/live/43663121/43491296/2295682.ts
+#EXTINF:-1 tvg-id="NSports.br" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/19/f3/9b/19f39bf9-bc3f-dd14-62a3-8450cfe930a6/source/512x512bb.jpg" group-title="ESPORTES | PPV" tvg-type="live",Nsports 1
+http://dorencdn.online:80/live/43663121/43491296/2299555.ts
+#EXTINF:-1 tvg-id="NSports.br" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/19/f3/9b/19f39bf9-bc3f-dd14-62a3-8450cfe930a6/source/512x512bb.jpg" group-title="ESPORTES | PPV" tvg-type="live",Nsports 1
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299555.m3u8
+#EXTINF:-1 tvg-id="NSports.br" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/19/f3/9b/19f39bf9-bc3f-dd14-62a3-8450cfe930a6/source/512x512bb.jpg" group-title="ESPORTES | PPV" tvg-type="live",Nsports 1
+https://xflex.top/live/14751258/216216216c/2148.m3u8
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",CazéTV 08
+https://xflex.top/live/14751258/216216216c/789617.ts
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",Nsports 2
+https://xflex.top/live/14751258/216216216c/2203.m3u8
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",Nsports 3
+https://xflex.top/live/14751258/216216216c/2204.m3u8
+#EXTINF:-1 tvg-id="DAZN.5.pt" group-title="ESPORTES | PPV" tvg-type="live",DAZN 5
+https://xflex.top/live/14751258/216216216c/1137.m3u8
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",DAZN 6
+https://xflex.top/live/14751258/216216216c/1138.m3u8
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",DAZN 7
+https://xflex.top/live/14751258/216216216c/1139.m3u8
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",DAZN 8
+https://xflex.top/live/14751258/216216216c/1140.m3u8
+#EXTINF:-1 group-title="ESPORTES | PPV" tvg-type="live",DAZN 9
+https://xflex.top/live/14751258/216216216c/1141.m3u8
 #EXTINF:-1 tvg-name="DISNEY + 01 HD" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="ESPORTES | DISNEY + SÉRIE B" tvg-type="live",Disney+ 01
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169095.ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="ESPORTES | DISNEY + SÉRIE B" tvg-type="live",Disney+ 01
@@ -1879,6 +1995,12 @@ https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/167984.ts
 #EXTINF:-1 tvg-id="Jovem.Pan.News.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/JovemPanNews.br.webp" group-title="NOTÍCIAS" tvg-type="live",JOVEM PAN FHD ¹
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/167984.ts
+#EXTINF:-1 tvg-id="Jovem.Pan.News.br" tvg-name="JOVEM PAN FHD ¹" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/JovemPanNews.br.webp" group-title="NOTÍCIAS" tvg-type="live",JOVEM PAN FHD ¹
+http://dorencdn.online:80/live/43663121/43491296/438849.ts
+#EXTINF:-1 tvg-id="Jovem.Pan.News.br" tvg-name="JOVEM PAN FHD ¹" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/JovemPanNews.br.webp" group-title="NOTÍCIAS" tvg-type="live",JOVEM PAN FHD ¹
+http://dorencdn.online:80/live/43663121/43491296/438850.ts
+#EXTINF:-1 tvg-id="Jovem.Pan.News.br" tvg-name="JOVEM PAN FHD ¹" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/JovemPanNews.br.webp" group-title="NOTÍCIAS" tvg-type="live",JOVEM PAN FHD ¹
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/438849.m3u8
 #EXTINF:-1 tvg-id="Jovem.Pan.News.br" group-title="NOTÍCIAS" tvg-type="live",JOVEM PAN HD ¹
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/167985.ts
 #EXTINF:-1 tvg-id="Jovem.Pan.News.br" tvg-name="JOVEM PAN HD ¹" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" group-title="NOTÍCIAS" tvg-type="live",JOVEM PAN HD ¹
@@ -2069,6 +2191,38 @@ https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8
 https://iptv-nexus-xtream.bulutworks.workers.dev/play/911.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWkbhuKc_RfjIEijcZJDppTxalZ4aIaNGxysY_3INeLmrClzsByboN_0eDvzzTYIIoInFTuQqRqr4GN7caEnf1bcJ-0DXOQd4s5vhQ1OP7Hw6nRLT7iy1zNifb10LIAwN9iUTNF-h-kDoi7WGqWghYkQJzArlVJdS4_mO78SV4UIsrA9ODZ8QpYejRcww/s1600/vtr%20channel.jpg" group-title="NOTÍCIAS" tvg-type="live",WTV Brasil
 https://stmv7.samcast.com.br/wtvbrasil/wtvbrasil/playlist.m3u8
+#EXTINF:-1 tvg-id="Climatempo.br" group-title="NOTÍCIAS" tvg-type="live",Climatempo
+https://live.lixe.net/hls/g3/TV%20Climatempo%20TV/index.m3u8
+#EXTINF:-1 tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="NOTÍCIAS" tvg-type="live",CNN Portugal
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
+#EXTINF:-1 tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="NOTÍCIAS" tvg-type="live",CNN Portugal
+https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
+#EXTINF:-1 tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="NOTÍCIAS" tvg-type="live",CNN Portugal
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/dw.png" group-title="NOTÍCIAS" tvg-type="live",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/dw.png" group-title="NOTÍCIAS" tvg-type="live",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/dw.png" group-title="NOTÍCIAS" tvg-type="live",DW English
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1265
+#EXTINF:-1 tvg-logo="https://lut.im/gJNC2QyE5E/0H6qgfUBtws62l8j.png" group-title="NOTÍCIAS" tvg-type="live",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-logo="https://lut.im/gJNC2QyE5E/0H6qgfUBtws62l8j.png" group-title="NOTÍCIAS" tvg-type="live",Al Jazeera English
+https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BR/us_al_jazeera_en_76786c25.m3u8
+#EXTINF:-1 tvg-id="CnnInternational.br" tvg-logo="https://i.ibb.co/Vj05wmZ/HD.png" group-title="NOTÍCIAS" tvg-type="live",CNN International
+http://dorencdn.online:80/live/43663121/43491296/455183.ts
+#EXTINF:-1 tvg-id="CnnInternational.br" tvg-logo="https://i.ibb.co/Vj05wmZ/HD.png" group-title="NOTÍCIAS" tvg-type="live",CNN International
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455183.m3u8
+#EXTINF:-1 tvg-id="CnnInternational.br" tvg-logo="https://i.ibb.co/Vj05wmZ/HD.png" group-title="NOTÍCIAS" tvg-type="live",CNN International
+https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SIC.Notícias.HD.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICNoticias.pt.png" group-title="NOTÍCIAS" tvg-type="live",SIC Notícias
+https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="BbcNews.br" group-title="NOTÍCIAS" tvg-type="live",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-id="BbcNews.br" group-title="NOTÍCIAS" tvg-type="live",BBC News
+https://live.lixe.net/hls/g3/BBC%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Sky.News.pt" group-title="NOTÍCIAS" tvg-type="live",Sky News
+http://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c1QqslA.png" group-title="DOCUMENTÁRIOS" tvg-type="live",Alpha Channel
 https://isaocorp.cloudecast.com/alphachannel/index.m3u8
 #EXTINF:0 tvg-logo="https://i.imgur.com/c1QqslA.png" group-title="DOCUMENTÁRIOS" tvg-type="live",ALPHA CHANNEL
@@ -2433,6 +2587,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/18245.m3u8
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13511.ts
 #EXTINF:-1 tvg-id="TLC.br" tvg-name="DISCOVERY TLC" tvg-logo="http://4.bp.blogspot.com/-pkhwk3sCDcA/XmRPXw6eTII/AAAAAAAACUY/m7bS_xJ-4w0Glc2R7wVro-mxpLtsXhz8QCK4BGAYYCw/s400/TLC.png" group-title="DISCOVERY" tvg-type="live",DISCOVERY TLC
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13511.ts
+#EXTINF:-1 tvg-id="TLC.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TLC.br.webp" group-title="DISCOVERY" tvg-type="live",DISCOVERY TLC
+http://79.127.238.228:14433
+#EXTINF:-1 tvg-id="TLC.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TLC.br.webp" group-title="DISCOVERY" tvg-type="live",DISCOVERY TLC
+http://dorencdn.online:80/live/43663121/43491296/17860.ts
+#EXTINF:-1 tvg-id="TLC.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TLC.br.webp" group-title="DISCOVERY" tvg-type="live",DISCOVERY TLC
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17860.m3u8
 #EXTINF:-1 tvg-id="TLC.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TLC.br.webp" group-title="DISCOVERY" tvg-type="live",DISCOVERY TLC FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8753.ts
 #EXTINF:-1 tvg-id="TLC.br" tvg-name="DISCOVERY TLC FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TLC.br.webp" group-title="DISCOVERY" tvg-type="live",DISCOVERY TLC FHD
@@ -2529,6 +2689,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/17679.m3u8
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8932.ts
 #EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-name="ID - INVESTIGAÇÃO DISCOVERY FHD" tvg-logo="http://1.bp.blogspot.com/-Gecf4_UVW7Y/Xk70aNhiV0I/AAAAAAAACFs/1iczvzGT0XMxMqNaIWca9KCEgxaiuPuEgCLcBGAsYHQ/s1600/investigationdiscovery.png" group-title="DISCOVERY" tvg-type="live",ID - INVESTIGAÇÃO DISCOVERY FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8932.ts
+#EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InvestigationDiscovery.br.webp" group-title="DISCOVERY" tvg-type="live",ID - INVESTIGAÇÃO DISCOVERY FHD
+http://dorencdn.online:80/live/43663121/43491296/17651.ts
+#EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InvestigationDiscovery.br.webp" group-title="DISCOVERY" tvg-type="live",ID - INVESTIGAÇÃO DISCOVERY FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17651.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InvestigationDiscovery.br.webp" group-title="DISCOVERY" tvg-type="live",ID - INVESTIGAÇÃO DISCOVERY FHD
+https://xflex.top/live/14751258/216216216c/1675.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-name="ID - INVESTIGAÇÃO DISCOVERY FHD H.265" tvg-logo="http://1.bp.blogspot.com/-Gecf4_UVW7Y/Xk70aNhiV0I/AAAAAAAACFs/1iczvzGT0XMxMqNaIWca9KCEgxaiuPuEgCLcBGAsYHQ/s1600/investigationdiscovery.png" group-title="DISCOVERY" tvg-type="live",ID - INVESTIGAÇÃO DISCOVERY FHD H.265
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91403.ts
 #EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InvestigationDiscovery.br.webp" group-title="DISCOVERY" tvg-type="live",ID - INVESTIGAÇÃO DISCOVERY FHD H.265
@@ -2889,6 +3055,14 @@ https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeHome_BR/1080p
 https://pluto-proxy.lu-a-png.workers.dev/plu-68b8875777201ec428d9eaa5.m3u8
 #EXTINF:-1 tvg-id="TastemadeViagem.br" tvg-logo="https://images.pluto.tv/channels/68b8875777201ec428d9eaa5/featuredImage.jpg" group-title="VARIEDADES" tvg-type="live",Tastemade Viagem (720p)
 https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeTravel_BR/1080p-vtt/index.m3u8
+#EXTINF:-1 tvg-id="SaborArte.br" group-title="VARIEDADES" tvg-type="live",Sabor & Arte
+https://live.lixe.net/hls/g3/Sabor%20%26%20Arte%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TravelBoxBrazil.br" group-title="VARIEDADES" tvg-type="live",Travel Box Brazil
+https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TravelBoxBrazil.br" group-title="VARIEDADES" tvg-type="live",Travel Box Brazil
+http://dorencdn.online:80/live/43663121/43491296/17568.ts
+#EXTINF:-1 tvg-id="TravelBoxBrazil.br" group-title="VARIEDADES" tvg-type="live",Travel Box Brazil
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17568.m3u8
 #EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/GloboplayNovelas.br.webp" group-title="NOVELAS GLOBOPLAY" tvg-type="live",NOVELAS GLOBOPLAY
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13496.ts
 #EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-name="NOVELAS GLOBOPLAY FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/GloboplayNovelas.br.webp" group-title="NOVELAS GLOBOPLAY" tvg-type="live",NOVELAS GLOBOPLAY FHD
@@ -3199,6 +3373,12 @@ http://187.49.86.238:10000/bysid/49
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13584.ts
 #EXTINF:-1 tvg-id="Sony.br" tvg-name="SONY" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="FILMES E SÉRIES" tvg-type="live",SONY
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13584.ts
+#EXTINF:-1 tvg-id="Sony.br" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="FILMES E SÉRIES" tvg-type="live",SONY
+https://xflex.top/live/14751258/216216216c/2003.ts
+#EXTINF:-1 tvg-id="Sony.br" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="FILMES E SÉRIES" tvg-type="live",SONY
+https://xflex.top/live/14751258/216216216c/2005.ts
+#EXTINF:-1 tvg-id="Sony.br" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="FILMES E SÉRIES" tvg-type="live",SONY
+https://xflex.top/live/14751258/216216216c/2006.m3u8
 #EXTINF:-1 tvg-id="Sony.br" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="FILMES E SÉRIES" tvg-type="live",SONY FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9098.ts
 #EXTINF:-1 tvg-id="Sony.br" tvg-name="SONY FHD" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="FILMES E SÉRIES" tvg-type="live",SONY FHD
@@ -3269,6 +3449,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/17852.m3u8
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9115.ts
 #EXTINF:-1 tvg-id="StudioUniversal.br" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" group-title="FILMES E SÉRIES" tvg-type="live",STUDIO UNIVERSAL FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9115.ts
+#EXTINF:-1 tvg-id="StudioUniversal.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/StudioUniversal.br.webp" group-title="FILMES E SÉRIES" tvg-type="live",STUDIO UNIVERSAL FHD
+http://187.102.210.46/universo/index.m3u8
+#EXTINF:-1 tvg-id="StudioUniversal.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/StudioUniversal.br.webp" group-title="FILMES E SÉRIES" tvg-type="live",STUDIO UNIVERSAL FHD
+http://dorencdn.online:80/live/43663121/43491296/18040.ts
+#EXTINF:-1 tvg-id="StudioUniversal.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/StudioUniversal.br.webp" group-title="FILMES E SÉRIES" tvg-type="live",STUDIO UNIVERSAL FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18040.m3u8
 #EXTINF:-1 tvg-id="StudioUniversal.br" tvg-name="STUDIO UNIVERSAL FHD H.265" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" group-title="FILMES E SÉRIES" tvg-type="live",STUDIO UNIVERSAL FHD H.265
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108183.ts
 #EXTINF:-1 tvg-id="StudioUniversal.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/StudioUniversal.br.webp" group-title="FILMES E SÉRIES" tvg-type="live",STUDIO UNIVERSAL FHD H.265
@@ -3501,6 +3687,42 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/35259.ts
 http://dorencdn.online:80/live/43663121/43491296/17880.ts
 #EXTINF:-1 tvg-id="warner.br" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" group-title="FILMES E SÉRIES" tvg-type="live",Warner SD
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/17880.m3u8
+#EXTINF:-1 tvg-id="PrimeBoxBrazil.br" group-title="FILMES E SÉRIES" tvg-type="live",Prime Box Brazil
+https://live.lixe.net/hls/g3/Prime%20Box%20Brazil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="PrimeBoxBrazil.br" group-title="FILMES E SÉRIES" tvg-type="live",Prime Box Brazil
+http://dorencdn.online:80/live/43663121/43491296/1828841.ts
+#EXTINF:-1 tvg-id="PrimeBoxBrazil.br" group-title="FILMES E SÉRIES" tvg-type="live",Prime Box Brazil
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828841.m3u8
+#EXTINF:-1 tvg-id="SonyMovies.br" group-title="FILMES E SÉRIES" tvg-type="live",Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="UsaNetwork.br" tvg-logo="https://i.imgur.com/wNxKZ8T.png" group-title="FILMES E SÉRIES" tvg-type="live",USA Network
+http://dorencdn.online:80/live/43663121/43491296/18034.ts
+#EXTINF:-1 tvg-id="UsaNetwork.br" tvg-logo="https://i.imgur.com/wNxKZ8T.png" group-title="FILMES E SÉRIES" tvg-type="live",USA Network
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18034.m3u8
+#EXTINF:-1 tvg-id="UsaNetwork.br" tvg-logo="https://i.imgur.com/wNxKZ8T.png" group-title="FILMES E SÉRIES" tvg-type="live",USA Network
+https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8
+#EXTINF:-1 tvg-id="truTV.br" tvg-logo="https://imgur.com/60Kj98W.jpeg" group-title="FILMES E SÉRIES" tvg-type="live",truTV
+http://dorencdn.online:80/live/43663121/43491296/408358.ts
+#EXTINF:-1 tvg-id="truTV.br" tvg-logo="https://imgur.com/60Kj98W.jpeg" group-title="FILMES E SÉRIES" tvg-type="live",truTV
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/408358.m3u8
+#EXTINF:-1 tvg-id="FilmArts.br" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="FILMES E SÉRIES" tvg-type="live",Film&Arts
+http://dorencdn.online:80/live/43663121/43491296/1828814.ts
+#EXTINF:-1 tvg-id="FilmArts.br" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="FILMES E SÉRIES" tvg-type="live",Film&Arts
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828814.m3u8
+#EXTINF:-1 tvg-id="FilmArts.br" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="FILMES E SÉRIES" tvg-type="live",Film&Arts
+https://xflex.top/live/14751258/216216216c/1218.ts
+#EXTINF:-1 tvg-id="UniversalPremiere.br" group-title="FILMES E SÉRIES" tvg-type="live",Universal Premiere
+https://xflex.top/live/14751258/216216216c/2161.ts
+#EXTINF:-1 tvg-id="UniversalPremiere.br" group-title="FILMES E SÉRIES" tvg-type="live",Universal Premiere
+https://xflex.top/live/14751258/216216216c/2162.ts
+#EXTINF:-1 tvg-id="AdultSwim.br" group-title="FILMES E SÉRIES" tvg-type="live",Adult Swim
+https://xflex.top/live/14751258/216216216c/1005.ts
+#EXTINF:-1 tvg-id="AdultSwim.br" group-title="FILMES E SÉRIES" tvg-type="live",Adult Swim
+https://xflex.top/live/14751258/216216216c/1006.ts
+#EXTINF:-1 tvg-id="AdultSwim.br" group-title="FILMES E SÉRIES" tvg-type="live",Adult Swim
+https://xflex.top/live/14751258/216216216c/1007.ts
+#EXTINF:-1 tvg-id="UniversalReality.br" group-title="FILMES E SÉRIES" tvg-type="live",Universal Reality
+https://xflex.top/live/14751258/216216216c/2163.ts
 #EXTINF:-1 tvg-id="HBO.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/HBO.br.webp" group-title="HBO" tvg-type="live",HBO 4K
 http://dorencdn.online:80/live/43663121/43491296/1107721.ts
 #EXTINF:-1 tvg-id="HBO.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/HBO.br.webp" group-title="HBO" tvg-type="live",HBO 4K
@@ -4145,16 +4367,70 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/18087.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13071.ts
 #EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 01
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13071.ts
+#EXTINF:-1 tvg-name="CINE SKY 01" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 01
+http://dorencdn.online:80/live/43663121/43491296/35643.ts
+#EXTINF:-1 tvg-name="CINE SKY 01" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35643.m3u8
+#EXTINF:-1 tvg-name="CINE SKY 01" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 01
+https://xflex.top/live/14751258/216216216c/1102.m3u8
 #EXTINF:-1 tvg-name="CINE SKY 02" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 02
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13072.ts
 #EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 02
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13072.ts
+#EXTINF:-1 tvg-name="CINE SKY 02" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 02
+http://dorencdn.online:80/live/43663121/43491296/35644.ts
+#EXTINF:-1 tvg-name="CINE SKY 02" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35644.m3u8
+#EXTINF:-1 tvg-name="CINE SKY 02" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 02
+https://xflex.top/live/14751258/216216216c/1103.m3u8
 #EXTINF:-1 tvg-name="CINE SKY 03" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 03
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13073.ts
 #EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 03
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13073.ts
+#EXTINF:-1 tvg-name="CINE SKY 03" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 03
+http://dorencdn.online:80/live/43663121/43491296/35645.ts
+#EXTINF:-1 tvg-name="CINE SKY 03" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35645.m3u8
+#EXTINF:-1 tvg-name="CINE SKY 03" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 03
+https://xflex.top/live/14751258/216216216c/1104.m3u8
 #EXTINF:-1 tvg-name="CINE SKY 05" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 04
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13075.ts
+#EXTINF:-1 tvg-name="CINE SKY 05" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 04
+http://dorencdn.online:80/live/43663121/43491296/35646.ts
+#EXTINF:-1 tvg-name="CINE SKY 05" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35646.m3u8
+#EXTINF:-1 tvg-name="CINE SKY 05" tvg-logo="http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png" group-title="CINE SKY" tvg-type="live",CINE SKY 04
+https://xflex.top/live/14751258/216216216c/1105.m3u8
+#EXTINF:-1 group-title="CINE SKY" tvg-type="live",CINE SKY 05
+http://dorencdn.online:80/live/43663121/43491296/35647.ts
+#EXTINF:-1 group-title="CINE SKY" tvg-type="live",CINE SKY 05
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35647.m3u8
+#EXTINF:-1 group-title="CINE SKY" tvg-type="live",CINE SKY 05
+https://xflex.top/live/14751258/216216216c/1106.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 06
+http://dorencdn.online:80/live/43663121/43491296/455179.ts
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 06
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455179.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 06
+https://xflex.top/live/14751258/216216216c/1107.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 07
+http://dorencdn.online:80/live/43663121/43491296/455180.ts
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 07
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455180.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 07
+https://xflex.top/live/14751258/216216216c/1108.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 08
+http://dorencdn.online:80/live/43663121/43491296/455181.ts
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 08
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455181.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 08
+https://xflex.top/live/14751258/216216216c/1109.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 09
+http://dorencdn.online:80/live/43663121/43491296/455182.ts
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 09
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455182.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="CINE SKY" tvg-type="live",CINE SKY 09
+https://xflex.top/live/14751258/216216216c/1110.m3u8
 #EXTINF:-1 group-title="INFANTIS" tvg-type="live",24H Animes
 https://live.lixe.net/hls/g3/ANIME%20TV%20TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CFSSTID.png" group-title="INFANTIS" tvg-type="live",ANIME TV
@@ -4559,6 +4835,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168922.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168923.ts
 #EXTINF:-1 tvg-id="InterTVAltoLitoral.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVAltoLitoral.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ INTER TV ALTO LITORAL FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168923.ts
+#EXTINF:-1 tvg-id="InterTVAltoLitoral.br" tvg-name="GLOBO RJ INTER TV ALTO LITORAL FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVAltoLitoral.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ INTER TV ALTO LITORAL FHD
+https://live.lixe.net/hls/g3/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
+#EXTINF:-1 tvg-id="InterTVAltoLitoral.br" tvg-name="GLOBO RJ INTER TV ALTO LITORAL FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVAltoLitoral.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ INTER TV ALTO LITORAL FHD
+http://dorencdn.online:80/live/43663121/43491296/451632.ts
+#EXTINF:-1 tvg-id="InterTVAltoLitoral.br" tvg-name="GLOBO RJ INTER TV ALTO LITORAL FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVAltoLitoral.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ INTER TV ALTO LITORAL FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451632.m3u8
 #EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="GLOBO RJ INTERIOR HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ INTERIOR HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168924.ts
 #EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ INTERIOR HD
@@ -4567,14 +4849,32 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168924.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168925.ts
 #EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ PLANÍCIE HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168925.ts
+#EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="GLOBO RJ PLANÍCIE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ PLANÍCIE HD
+http://dorencdn.online:80/live/43663121/43491296/1792460.ts
+#EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="GLOBO RJ PLANÍCIE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ PLANÍCIE HD
+http://dorencdn.online:80/live/43663121/43491296/1792461.ts
+#EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="GLOBO RJ PLANÍCIE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO RJ PLANÍCIE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1792460.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AMAZONICA MANAUS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaManaus.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZONICA MANAUS HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168926.ts
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaManaus.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZONICA MANAUS HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168926.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AMAZONICA MANAUS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaManaus.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZONICA MANAUS HD
+https://live.lixe.net/hls/g3/Globo%20Rede%20Amaz%C3%B4nica%20Manaus%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AMAZONICA MANAUS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaManaus.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZONICA MANAUS HD
+http://dorencdn.online:80/live/43663121/43491296/38926.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AMAZONICA MANAUS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaManaus.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZONICA MANAUS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38926.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZÔNICA MACAPÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA MACAPÁ HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168928.ts
 #EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA MACAPÁ HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168928.ts
+#EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZÔNICA MACAPÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA MACAPÁ HD
+http://dorencdn.online:80/live/43663121/43491296/2168410.ts
+#EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZÔNICA MACAPÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA MACAPÁ HD
+http://dorencdn.online:80/live/43663121/43491296/2168411.ts
+#EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZÔNICA MACAPÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA MACAPÁ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168410.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonicaPortoVelho.br" tvg-name="GLOBO AMAZÔNICA PORTO VELHO FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaPortoVelho.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA PORTO VELHO FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168929.ts
 #EXTINF:-1 tvg-id="RedeAmazonicaPortoVelho.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaPortoVelho.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA PORTO VELHO FHD
@@ -4587,14 +4887,32 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/410455.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168930.ts
 #EXTINF:-1 tvg-id="RedeAmazonicaRioBranco.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaRioBranco.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA RIO BRANCO HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168930.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaRioBranco.br" tvg-name="GLOBO AMAZÔNICA RIO BRANCO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaRioBranco.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA RIO BRANCO HD
+https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeAmazonicaRioBranco.br" tvg-name="GLOBO AMAZÔNICA RIO BRANCO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaRioBranco.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA RIO BRANCO HD
+http://dorencdn.online:80/live/43663121/43491296/38936.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaRioBranco.br" tvg-name="GLOBO AMAZÔNICA RIO BRANCO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonicaRioBranco.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO AMAZÔNICA RIO BRANCO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38936.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BOA VISTA RORAIMA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO BOA VISTA RORAIMA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168931.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO BOA VISTA RORAIMA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168931.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BOA VISTA RORAIMA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO BOA VISTA RORAIMA HD
+http://dorencdn.online:80/live/43663121/43491296/410452.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BOA VISTA RORAIMA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO BOA VISTA RORAIMA HD
+http://dorencdn.online:80/live/43663121/43491296/410451.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BOA VISTA RORAIMA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO BOA VISTA RORAIMA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410452.m3u8
 #EXTINF:-1 tvg-id="EPTVSaoCarloseararaquara.br" tvg-name="GLOBO EPTV CENTRAL SÃO CARLOS SP HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSaoCarloseararaquara.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO EPTV CENTRAL SÃO CARLOS SP HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168932.ts
 #EXTINF:-1 tvg-id="EPTVSaoCarloseararaquara.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSaoCarloseararaquara.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO EPTV CENTRAL SÃO CARLOS SP HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168932.ts
+#EXTINF:-1 tvg-id="EPTVSaoCarloseararaquara.br" tvg-name="GLOBO EPTV CENTRAL SÃO CARLOS SP HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSaoCarloseararaquara.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO EPTV CENTRAL SÃO CARLOS SP HD
+https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8
+#EXTINF:-1 tvg-id="EPTVSaoCarloseararaquara.br" tvg-name="GLOBO EPTV CENTRAL SÃO CARLOS SP HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSaoCarloseararaquara.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO EPTV CENTRAL SÃO CARLOS SP HD
+http://dorencdn.online:80/live/43663121/43491296/442383.ts
+#EXTINF:-1 tvg-id="EPTVSaoCarloseararaquara.br" tvg-name="GLOBO EPTV CENTRAL SÃO CARLOS SP HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSaoCarloseararaquara.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO EPTV CENTRAL SÃO CARLOS SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442383.m3u8
 #EXTINF:-1 tvg-id="EPTVSuldeMinas.br" tvg-name="GLOBO EPTV SUL DE MINAS FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSuldeMinas.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO EPTV SUL DE MINAS FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168933.ts
 #EXTINF:-1 tvg-id="EPTVSuldeMinas.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVSuldeMinas.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",Globo EPTV Sul de Minas
@@ -4709,6 +5027,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168948.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168949.ts
 #EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO TV BRASÍLIA FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168949.ts
+#EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-name="GLOBO TV BRASÍLIA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO TV BRASÍLIA FHD
+http://79.127.238.228:14173
+#EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-name="GLOBO TV BRASÍLIA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO TV BRASÍLIA FHD
+https://live.lixe.net/hls/g3/GLOBO%20Brasilia%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-name="GLOBO TV BRASÍLIA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO TV BRASÍLIA FHD
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/849.m3u8
 #EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO TV BRASÍLIA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168950.ts
 #EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-name="GLOBO TV BRASÍLIA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",GLOBO TV BRASÍLIA HD
@@ -4779,6 +5103,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168958.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168959.ts
 #EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvGazetaSul.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",TV GAZETA VITÓRIA ES FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168959.ts
+#EXTINF:-1 tvg-id="globosp.br" tvg-name="TV GAZETA VITÓRIA ES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvGazetaSul.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",TV GAZETA VITÓRIA ES FHD
+https://net11.sattvgo.com.br/GLOBO_ES/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="globosp.br" tvg-name="TV GAZETA VITÓRIA ES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvGazetaSul.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",TV GAZETA VITÓRIA ES FHD
+https://live.lixe.net/hls/g3/Globo%20TV%20Gazeta%20Vitoria%20TV/index.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-name="TV GAZETA VITÓRIA ES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvGazetaSul.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",TV GAZETA VITÓRIA ES FHD
+http://dorencdn.online:80/live/43663121/43491296/39000.ts
 #EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvGazetaSul.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",TV GAZETA VITÓRIA ES HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168960.ts
 #EXTINF:-1 tvg-id="globosp.br" tvg-name="TV GAZETA VITÓRIA ES HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvGazetaSul.br.webp" group-title="TV ABERTA | GLOBO CAPITAIS" tvg-type="live",TV GAZETA VITÓRIA ES HD
@@ -4787,6 +5117,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168960.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168961.ts
 #EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO AMAZONICA RO H.265
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168961.ts
+#EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZONICA RO H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO AMAZONICA RO H.265
+https://live.lixe.net/hls/g3/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZONICA RO H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO AMAZONICA RO H.265
+http://dorencdn.online:80/live/43663121/43491296/451658.ts
+#EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZONICA RO H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO AMAZONICA RO H.265
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451658.m3u8
 #EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-name="GLOBO AMAZÔNICA CRUZEIRO ACRE H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO AMAZÔNICA CRUZEIRO ACRE H.265
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168962.ts
 #EXTINF:-1 tvg-id="RedeAmazonica.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeAmazonica.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO AMAZÔNICA CRUZEIRO ACRE H.265
@@ -4795,6 +5131,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168962.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168963.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO BAHIA SANTA CRUZ H.265
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168963.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BAHIA SANTA CRUZ H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO BAHIA SANTA CRUZ H.265
+http://dorencdn.online:80/live/43663121/43491296/113042.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BAHIA SANTA CRUZ H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO BAHIA SANTA CRUZ H.265
+http://dorencdn.online:80/live/43663121/43491296/2144111.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BAHIA SANTA CRUZ H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO BAHIA SANTA CRUZ H.265
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113042.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO BAHIA VDC H.265" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO BAHIA VDC H.265
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168964.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO BAHIA VDC H.265
@@ -4879,6 +5221,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168974.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168975.ts
 #EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCabugi.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER CABUGI FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168975.ts
+#EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="GLOBO INTER CABUGI FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCabugi.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER CABUGI FHD
+https://live.lixe.net/hls/g3/GLOBO%20NATAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="GLOBO INTER CABUGI FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCabugi.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER CABUGI FHD
+http://dorencdn.online:80/live/43663121/43491296/451634.ts
+#EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="GLOBO INTER CABUGI FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCabugi.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER CABUGI FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451634.m3u8
 #EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="GLOBO INTER CABUGI RN HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCabugi.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER CABUGI RN HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168976.ts
 #EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCabugi.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER CABUGI RN HD
@@ -4895,10 +5243,18 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168979.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168980.ts
 #EXTINF:-1 tvg-id="InterTVCostaBranca.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCostaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV COSTA BRANCA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168980.ts
+#EXTINF:-1 tvg-id="InterTVCostaBranca.br" tvg-name="GLOBO INTER TV COSTA BRANCA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTVCostaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV COSTA BRANCA HD
+https://live.lixe.net/hls/g3/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8
 #EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-name="GLOBO INTER TV DOS VALES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168981.ts
 #EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168981.ts
+#EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-name="GLOBO INTER TV DOS VALES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES FHD
+http://dorencdn.online:80/live/43663121/43491296/113058.ts
+#EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-name="GLOBO INTER TV DOS VALES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES FHD
+http://dorencdn.online:80/live/43663121/43491296/451636.ts
+#EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-name="GLOBO INTER TV DOS VALES FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113058.m3u8
 #EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168982.ts
 #EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-name="GLOBO INTER TV DOS VALES HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO INTER TV DOS VALES HD
@@ -4923,6 +5279,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168986.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168987.ts
 #EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVFlorianopolis.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC FLORIANÓPOLIS FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168987.ts
+#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="GLOBO NSC FLORIANÓPOLIS FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVFlorianopolis.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC FLORIANÓPOLIS FHD
+https://live.lixe.net/hls/g3/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="GLOBO NSC FLORIANÓPOLIS FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVFlorianopolis.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC FLORIANÓPOLIS FHD
+http://dorencdn.online:80/live/43663121/43491296/38907.ts
+#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="GLOBO NSC FLORIANÓPOLIS FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVFlorianopolis.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC FLORIANÓPOLIS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38907.m3u8
 #EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVFlorianopolis.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC FLORIANÓPOLIS HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168988.ts
 #EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVFlorianopolis.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC FLORIANÓPOLIS HD
@@ -4935,6 +5297,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168989.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168990.ts
 #EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVBlumenau.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV BLUMENAU FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168990.ts
+#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="GLOBO NSC TV BLUMENAU FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVBlumenau.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV BLUMENAU FHD
+http://dorencdn.online:80/live/43663121/43491296/451640.ts
+#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="GLOBO NSC TV BLUMENAU FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVBlumenau.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV BLUMENAU FHD
+http://dorencdn.online:80/live/43663121/43491296/451641.ts
+#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="GLOBO NSC TV BLUMENAU FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVBlumenau.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV BLUMENAU FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451640.m3u8
 #EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVBlumenau.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV BLUMENAU HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168991.ts
 #EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="GLOBO NSC TV BLUMENAU HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVBlumenau.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV BLUMENAU HD
@@ -4953,14 +5321,32 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1467069.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168993.ts
 #EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVCriciuma.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV CRICIÚMA FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168993.ts
+#EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-name="GLOBO NSC TV CRICIÚMA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVCriciuma.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV CRICIÚMA FHD
+http://dorencdn.online:80/live/43663121/43491296/451644.ts
+#EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-name="GLOBO NSC TV CRICIÚMA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVCriciuma.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV CRICIÚMA FHD
+http://dorencdn.online:80/live/43663121/43491296/451645.ts
+#EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-name="GLOBO NSC TV CRICIÚMA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVCriciuma.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV CRICIÚMA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451644.m3u8
 #EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="GLOBO NSC TV JOINVILLE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVJoinville.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV JOINVILLE FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168994.ts
 #EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVJoinville.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV JOINVILLE FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168994.ts
+#EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="GLOBO NSC TV JOINVILLE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVJoinville.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV JOINVILLE FHD
+http://dorencdn.online:80/live/43663121/43491296/451646.ts
+#EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="GLOBO NSC TV JOINVILLE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVJoinville.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV JOINVILLE FHD
+http://dorencdn.online:80/live/43663121/43491296/451647.ts
+#EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="GLOBO NSC TV JOINVILLE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSCTVJoinville.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO NSC TV JOINVILLE FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451646.m3u8
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS PASSO FUNDO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS PASSO FUNDO HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168995.ts
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS PASSO FUNDO HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168995.ts
+#EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS PASSO FUNDO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS PASSO FUNDO HD
+http://dorencdn.online:80/live/43663121/43491296/410462.ts
+#EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS PASSO FUNDO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS PASSO FUNDO HD
+http://dorencdn.online:80/live/43663121/43491296/451654.ts
+#EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS PASSO FUNDO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS PASSO FUNDO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410462.m3u8
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS SANTA CRUZ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS SANTA CRUZ FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168996.ts
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS SANTA CRUZ FHD
@@ -4973,6 +5359,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168997.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168998.ts
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS TV CAXIAS DO SUL HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168998.ts
+#EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS TV CAXIAS DO SUL HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS TV CAXIAS DO SUL HD
+http://dorencdn.online:80/live/43663121/43491296/446619.ts
+#EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS TV CAXIAS DO SUL HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS TV CAXIAS DO SUL HD
+http://dorencdn.online:80/live/43663121/43491296/451652.ts
+#EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS TV CAXIAS DO SUL HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS TV CAXIAS DO SUL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/446619.m3u8
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-name="GLOBO RBS TV CRUZ ALTA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS TV CRUZ ALTA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168999.ts
 #EXTINF:-1 tvg-id="RbsTv.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTv.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RBS TV CRUZ ALTA HD
@@ -5061,6 +5453,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169013.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169014.ts
 #EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVMaringa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC MARINGÁ FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169014.ts
+#EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="GLOBO RPC MARINGÁ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVMaringa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC MARINGÁ FHD
+http://dorencdn.online:80/live/43663121/43491296/451666.ts
+#EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="GLOBO RPC MARINGÁ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVMaringa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC MARINGÁ FHD
+http://dorencdn.online:80/live/43663121/43491296/451667.ts
+#EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="GLOBO RPC MARINGÁ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVMaringa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC MARINGÁ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451666.m3u8
 #EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVMaringa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC MARINGÁ HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169015.ts
 #EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="GLOBO RPC MARINGÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVMaringa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC MARINGÁ HD
@@ -5069,6 +5467,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169015.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169016.ts
 #EXTINF:-1 tvg-id="RPCTVParanavai.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVParanavai.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC PARANAVAÍ HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169016.ts
+#EXTINF:-1 tvg-id="RPCTVParanavai.br" tvg-name="GLOBO RPC PARANAVAÍ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVParanavai.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC PARANAVAÍ HD
+http://dorencdn.online:80/live/43663121/43491296/451668.ts
+#EXTINF:-1 tvg-id="RPCTVParanavai.br" tvg-name="GLOBO RPC PARANAVAÍ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVParanavai.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC PARANAVAÍ HD
+http://dorencdn.online:80/live/43663121/43491296/451669.ts
+#EXTINF:-1 tvg-id="RPCTVParanavai.br" tvg-name="GLOBO RPC PARANAVAÍ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVParanavai.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC PARANAVAÍ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451668.m3u8
 #EXTINF:-1 tvg-id="RPCTVPontaGrossa.br" tvg-name="GLOBO RPC PONTA GROSSA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVPontaGrossa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO RPC PONTA GROSSA FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169017.ts
 #EXTINF:-1 tvg-id="RPCTVPontaGrossa.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RPCTVPontaGrossa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",Globo RPC Ponta Grossa
@@ -5091,6 +5495,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169020.ts
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169021.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO SÃO JOSÉ DO RIO PRETO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO SÃO JOSÉ DO RIO PRETO HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169021.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO SÃO JOSÉ DO RIO PRETO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO SÃO JOSÉ DO RIO PRETO HD
+http://dorencdn.online:80/live/43663121/43491296/39061.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO SÃO JOSÉ DO RIO PRETO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO SÃO JOSÉ DO RIO PRETO HD
+http://dorencdn.online:80/live/43663121/43491296/39064.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO SÃO JOSÉ DO RIO PRETO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO SÃO JOSÉ DO RIO PRETO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39061.m3u8
 #EXTINF:-1 tvg-id="TVTapajos.br" tvg-name="GLOBO TAPAJÓS PA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTapajos.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TAPAJÓS PA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169022.ts
 #EXTINF:-1 tvg-id="TVTapajos.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTapajos.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TAPAJÓS PA HD
@@ -5107,10 +5517,22 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169024.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169025.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ANHANGUERA TOCANTINS HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169025.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV ANHANGUERA TOCANTINS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ANHANGUERA TOCANTINS HD
+https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV ANHANGUERA TOCANTINS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ANHANGUERA TOCANTINS HD
+http://dorencdn.online:80/live/43663121/43491296/2293449.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV ANHANGUERA TOCANTINS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ANHANGUERA TOCANTINS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2293449.m3u8
 #EXTINF:-1 tvg-id="TVAsaBranca.br" tvg-name="GLOBO TV ASA BRANCA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAsaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ASA BRANCA FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169026.ts
 #EXTINF:-1 tvg-id="TVAsaBranca.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAsaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ASA BRANCA FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169026.ts
+#EXTINF:-1 tvg-id="TVAsaBranca.br" tvg-name="GLOBO TV ASA BRANCA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAsaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ASA BRANCA FHD
+https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Pernambuco%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVAsaBranca.br" tvg-name="GLOBO TV ASA BRANCA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAsaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ASA BRANCA FHD
+http://dorencdn.online:80/live/43663121/43491296/113383.ts
+#EXTINF:-1 tvg-id="TVAsaBranca.br" tvg-name="GLOBO TV ASA BRANCA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAsaBranca.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV ASA BRANCA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113383.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV BAHIA FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV BAHIA FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169027.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV BAHIA FHD
@@ -5135,6 +5557,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169029.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169030.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV CLUBE PIAUÍ FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169030.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV CLUBE PIAUÍ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV CLUBE PIAUÍ FHD
+http://dorencdn.online:80/live/43663121/43491296/922580.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV CLUBE PIAUÍ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV CLUBE PIAUÍ FHD
+http://dorencdn.online:80/live/43663121/43491296/922581.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV CLUBE PIAUÍ FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV CLUBE PIAUÍ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922580.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV CLUBE PIAUÍ HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169031.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV CLUBE PIAUÍ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV CLUBE PIAUÍ HD
@@ -5143,6 +5571,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169031.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169032.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV DIÁRIO HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169032.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV DIÁRIO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV DIÁRIO HD
+http://dorencdn.online:80/live/43663121/43491296/451677.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV DIÁRIO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV DIÁRIO HD
+http://dorencdn.online:80/live/43663121/43491296/451678.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV DIÁRIO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV DIÁRIO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451677.m3u8
 #EXTINF:-1 tvg-id="TVDiarioMogidasCruzes.br" tvg-name="GLOBO TV DIÁRIO MOGI DAS CRUZES HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVDiarioMogidasCruzes.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV DIÁRIO MOGI DAS CRUZES HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169033.ts
 #EXTINF:-1 tvg-id="TVDiarioMogidasCruzes.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVDiarioMogidasCruzes.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV DIÁRIO MOGI DAS CRUZES HD
@@ -5159,6 +5593,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168413.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169034.ts
 #EXTINF:-1 tvg-id="TVFronteira.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVFronteira.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV FRONTEIRA PAULISTA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169034.ts
+#EXTINF:-1 tvg-id="TVFronteira.br" tvg-name="GLOBO TV FRONTEIRA PAULISTA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVFronteira.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV FRONTEIRA PAULISTA HD
+http://dorencdn.online:80/live/43663121/43491296/451679.ts
+#EXTINF:-1 tvg-id="TVFronteira.br" tvg-name="GLOBO TV FRONTEIRA PAULISTA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVFronteira.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV FRONTEIRA PAULISTA HD
+http://dorencdn.online:80/live/43663121/43491296/451680.ts
+#EXTINF:-1 tvg-id="TVFronteira.br" tvg-name="GLOBO TV FRONTEIRA PAULISTA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVFronteira.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV FRONTEIRA PAULISTA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451679.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV GAZETA ES HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV GAZETA ES HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169035.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV GAZETA ES HD
@@ -5171,6 +5611,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169036.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169037.ts
 #EXTINF:-1 tvg-id="TVIntegracaoAraxa.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVIntegracaoAraxa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV INTEGRAÇÃO ARAXÁ HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169037.ts
+#EXTINF:-1 tvg-id="TVIntegracaoAraxa.br" tvg-name="GLOBO TV INTEGRAÇÃO ARAXÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVIntegracaoAraxa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV INTEGRAÇÃO ARAXÁ HD
+http://dorencdn.online:80/live/43663121/43491296/451685.ts
+#EXTINF:-1 tvg-id="TVIntegracaoAraxa.br" tvg-name="GLOBO TV INTEGRAÇÃO ARAXÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVIntegracaoAraxa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV INTEGRAÇÃO ARAXÁ HD
+http://dorencdn.online:80/live/43663121/43491296/451686.ts
+#EXTINF:-1 tvg-id="TVIntegracaoAraxa.br" tvg-name="GLOBO TV INTEGRAÇÃO ARAXÁ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVIntegracaoAraxa.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV INTEGRAÇÃO ARAXÁ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451685.m3u8
 #EXTINF:-1 tvg-id="TVIntegracao.br" tvg-name="GLOBO TV INTEGRAÇÃO ITUITABA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVIntegracao.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV INTEGRAÇÃO ITUITABA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169038.ts
 #EXTINF:-1 tvg-id="TVIntegracao.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVIntegracao.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV INTEGRAÇÃO ITUITABA HD
@@ -5235,6 +5681,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169051.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169052.ts
 #EXTINF:-1 tvg-id="TVMirante.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVMirante.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV MIRANTE BALSAS HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169052.ts
+#EXTINF:-1 tvg-id="TVMirante.br" tvg-name="GLOBO TV MIRANTE BALSAS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVMirante.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV MIRANTE BALSAS HD
+http://dorencdn.online:80/live/43663121/43491296/2144105.ts
+#EXTINF:-1 tvg-id="TVMirante.br" tvg-name="GLOBO TV MIRANTE BALSAS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVMirante.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV MIRANTE BALSAS HD
+http://dorencdn.online:80/live/43663121/43491296/2144106.ts
+#EXTINF:-1 tvg-id="TVMirante.br" tvg-name="GLOBO TV MIRANTE BALSAS HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVMirante.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV MIRANTE BALSAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144105.m3u8
 #EXTINF:-1 tvg-id="TVMirante.br" tvg-name="GLOBO TV MIRANTE COCAIS FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVMirante.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV MIRANTE COCAIS FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169053.ts
 #EXTINF:-1 tvg-id="TVMirante.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVMirante.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV MIRANTE COCAIS FHD
@@ -5311,6 +5763,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169062.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169063.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV OESTE HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169063.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV OESTE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV OESTE HD
+https://live.lixe.net/hls/g3/Globo%20TV%20Oeste%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV OESTE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV OESTE HD
+http://dorencdn.online:80/live/43663121/43491296/1527828.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV OESTE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV OESTE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1527828.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV PARAIBA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV PARAIBA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169064.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV PARAIBA HD
@@ -5323,6 +5781,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169065.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169066.ts
 #EXTINF:-1 tvg-id="RbsTvBageGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTvBageGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV RBS BAGÉ HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169066.ts
+#EXTINF:-1 tvg-id="RbsTvBageGlobo.br" tvg-name="GLOBO TV RBS BAGÉ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTvBageGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV RBS BAGÉ HD
+http://dorencdn.online:80/live/43663121/43491296/2144107.ts
+#EXTINF:-1 tvg-id="RbsTvBageGlobo.br" tvg-name="GLOBO TV RBS BAGÉ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTvBageGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV RBS BAGÉ HD
+http://dorencdn.online:80/live/43663121/43491296/2144108.ts
+#EXTINF:-1 tvg-id="RbsTvBageGlobo.br" tvg-name="GLOBO TV RBS BAGÉ HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RbsTvBageGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV RBS BAGÉ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144107.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV RECIFE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV RECIFE FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169067.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV RECIFE FHD
@@ -5355,6 +5819,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169070.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169071.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERGIPE FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169071.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERGIPE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERGIPE FHD
+https://live.lixe.net/hls/g3/TV%20Sergipe%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERGIPE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERGIPE FHD
+http://dorencdn.online:80/live/43663121/43491296/1093702.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERGIPE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERGIPE FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1093702.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERGIPE HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169072.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERGIPE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERGIPE HD
@@ -5363,10 +5833,22 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169072.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169073.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERRA MAR HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169073.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERRA MAR HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERRA MAR HD
+https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERRA MAR HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERRA MAR HD
+http://dorencdn.online:80/live/43663121/43491296/451696.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SERRA MAR HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SERRA MAR HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451696.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SUBAÉ BA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUBAÉ BA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169074.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUBAÉ BA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169074.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SUBAÉ BA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUBAÉ BA HD
+http://dorencdn.online:80/live/43663121/43491296/2144113.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SUBAÉ BA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUBAÉ BA HD
+http://dorencdn.online:80/live/43663121/43491296/2144114.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SUBAÉ BA HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUBAÉ BA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144113.m3u8
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="GLOBO TV SUDOESTE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUDOESTE FHD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169075.ts
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGlobo.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV SUDOESTE FHD
@@ -5419,6 +5901,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/39074.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169081.ts
 #EXTINF:-1 tvg-id="TvVanguarda.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA SJC FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169081.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA SJC FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA SJC FHD
+https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA SJC FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA SJC FHD
+http://dorencdn.online:80/live/43663121/43491296/392513.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA SJC FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA SJC FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/392513.m3u8
 #EXTINF:-1 tvg-id="TvVanguarda.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA SJC HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169082.ts
 #EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA SJC HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA SJC HD
@@ -5427,6 +5915,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169082.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169083.ts
 #EXTINF:-1 tvg-id="TvVanguarda.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA TTE HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169083.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA TTE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA TTE HD
+http://dorencdn.online:80/live/43663121/43491296/451706.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA TTE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA TTE HD
+http://dorencdn.online:80/live/43663121/43491296/451707.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="GLOBO TV VANGUARDA TTE HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VANGUARDA TTE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451706.m3u8
 #EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-name="GLOBO TV VERDES MARES CARIRI HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CARIRI HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169084.ts
 #EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CARIRI HD
@@ -5439,6 +5933,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/39084.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169085.ts
 #EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CE FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169085.ts
+#EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-name="GLOBO TV VERDES MARES CE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CE FHD
+https://live.lixe.net/hls/g3/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-name="GLOBO TV VERDES MARES CE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CE FHD
+http://dorencdn.online:80/live/43663121/43491296/39088.ts
+#EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-name="GLOBO TV VERDES MARES CE FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CE FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39088.m3u8
 #EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CE HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169086.ts
 #EXTINF:-1 tvg-id="TVVerdesMares.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVVerdesMares.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",GLOBO TV VERDES MARES CE HD
@@ -5465,6 +5965,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169091.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169092.ts
 #EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTEMBauru.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",TV TEM BAURU FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169092.ts
+#EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-name="TV TEM BAURU FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTEMBauru.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",TV TEM BAURU FHD
+https://live.lixe.net/hls/g3/TV%20TEM%20BAURU%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-name="TV TEM BAURU FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTEMBauru.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",TV TEM BAURU FHD
+http://dorencdn.online:80/live/43663121/43491296/39048.ts
+#EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-name="TV TEM BAURU FHD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTEMBauru.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",TV TEM BAURU FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39048.m3u8
 #EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTEMBauru.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",TV TEM BAURU HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169093.ts
 #EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVTEMBauru.br.webp" group-title="TV ABERTA | GLOBO REGIONAIS" tvg-type="live",TV TEM BAURU HD
@@ -5555,6 +6061,12 @@ http://tvvitoria2.viacast.tv/livepl/tvvitoria_2_original.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/291649.ts
 #EXTINF:-1 tvg-id="RecordBahia.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordBahia.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BAHIA
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/291649.ts
+#EXTINF:-1 tvg-id="RecordBahia.br" tvg-name="RECORD BAHIA ¹" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BAHIA
+https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="RecordBahia.br" tvg-name="RECORD BAHIA ¹" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BAHIA
+http://dorencdn.online:80/live/43663121/43491296/1108522.ts
+#EXTINF:-1 tvg-id="RecordBahia.br" tvg-name="RECORD BAHIA ¹" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BAHIA
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108522.m3u8
 #EXTINF:-1 tvg-id="RecordBahia.br" tvg-name="RECORD BAHIA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BAHIA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/291650.ts
 #EXTINF:-1 tvg-id="RecordBahia.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordBahia.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BAHIA HD
@@ -5563,6 +6075,12 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/291650.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/241952.ts
 #EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordTVBelem.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BELEM
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/241952.ts
+#EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-name="RECORD BELEM" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BELEM
+http://dorencdn.online:80/live/43663121/43491296/2041514.ts
+#EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-name="RECORD BELEM" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BELEM
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2041514.m3u8
+#EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-name="RECORD BELEM" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BELEM
+https://xflex.top/live/14751258/216216216c/1928.m3u8
 #EXTINF:-1 tvg-id="RecordTVBrasilia.br" tvg-name="RECORD BRASILIA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BRASILIA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/12988.ts
 #EXTINF:-1 tvg-id="RecordTVBrasilia.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordTVBrasilia.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD BRASILIA HD
@@ -5591,6 +6109,8 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/35842.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9055.ts
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordTVMinas.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD MINAS
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9055.ts
+#EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="RECORD MINAS" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD MINAS
+https://live.lixe.net/hls/g3/RECORD%20BH%20TV/index.m3u8
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordTVMinas.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD MINAS HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9054.ts
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="RECORD MINAS HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD MINAS HD
@@ -5655,10 +6175,20 @@ http://acaidopt.org:80/3llohwk4g9/kwf099q30o/241179.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/291660.ts
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SANTA CATARINA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/291660.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SANTA CATARINA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SANTA CATARINA HD
+http://dorencdn.online:80/live/43663121/43491296/1828808.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SANTA CATARINA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SANTA CATARINA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828808.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SERGIPE - ATALAIA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SERGIPE - ATALAIA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/291656.ts
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SERGIPE - ATALAIA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/291656.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SERGIPE - ATALAIA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SERGIPE - ATALAIA HD
+https://live.lixe.net/hls/g3/Record%20TV%20Atalaia%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SERGIPE - ATALAIA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SERGIPE - ATALAIA HD
+http://dorencdn.online:80/live/43663121/43491296/1110139.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SERGIPE - ATALAIA HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SERGIPE - ATALAIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1110139.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",Record SP
 https://live.lixe.net/hls/g3/RECORD%20NACIONAL%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD SP
@@ -5691,6 +6221,12 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108499.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/225833.ts
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD TROPICAL FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/225833.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TROPICAL FHD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD TROPICAL FHD
+https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TROPICAL FHD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD TROPICAL FHD
+https://video07.logicahost.com.br/portaldatropical/portaldatropical/chunklist_w1310062622.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TROPICAL FHD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD TROPICAL FHD
+http://dorencdn.online:80/live/43663121/43491296/1826085.ts
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD TV MINAS FHD
 http://dorencdn.online:80/live/43663121/43491296/1108533.ts
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="TV ABERTA | RECORD" tvg-type="live",RECORD TV MINAS FHD
@@ -5753,6 +6289,12 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/26722.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108770.ts
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNacional.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT ARATU BAHIA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108770.ts
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT ARATU BAHIA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT ARATU BAHIA HD
+https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT ARATU BAHIA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT ARATU BAHIA HD
+http://dorencdn.online:80/live/43663121/43491296/1108552.ts
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT ARATU BAHIA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT ARATU BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108552.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNacional.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9082.ts
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT FHD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT FHD
@@ -5779,14 +6321,30 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/30120.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/595274.ts
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNacional.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT JANGADEIRO FHD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/595274.ts
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT JANGADEIRO FHD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT JANGADEIRO FHD
+https://live.lixe.net/hls/g3/TV%20JANGADEIRO%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT JANGADEIRO FHD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT JANGADEIRO FHD
+https://xflex.top/live/14751258/216216216c/1993.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT JANGADEIRO FHD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT JANGADEIRO FHD
+https://xflex.top/live/14751258/216216216c/1994.m3u8
 #EXTINF:-1 tvg-id="SbtPr.br" tvg-name="SBT PARANA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PARANA HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/88432.ts
 #EXTINF:-1 tvg-id="SbtPr.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SbtPr.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT PARANA HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/88432.ts
+#EXTINF:-1 tvg-id="SbtPr.br" tvg-name="SBT PARANA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PARANA HD
+http://dorencdn.online:80/live/43663121/43491296/1108564.ts
+#EXTINF:-1 tvg-id="SbtPr.br" tvg-name="SBT PARANA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PARANA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108564.m3u8
+#EXTINF:-1 tvg-id="SbtPr.br" tvg-name="SBT PARANA HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PARANA HD
+https://xflex.top/live/14751258/216216216c/1975.m3u8
 #EXTINF:-1 tvg-id="SbtPi.br" tvg-name="SBT PIAUI HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PIAUI HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/131432.ts
 #EXTINF:-1 tvg-id="SbtPi.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SbtPi.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT PIAUI HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/131432.ts
+#EXTINF:-1 tvg-id="SbtPi.br" tvg-name="SBT PIAUI HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PIAUI HD
+http://dorencdn.online:80/live/43663121/43491296/1109281.ts
+#EXTINF:-1 tvg-id="SbtPi.br" tvg-name="SBT PIAUI HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT PIAUI HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109281.m3u8
 #EXTINF:-1 tvg-id="SbtRj.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SbtRj.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT RJ
 https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8
 #EXTINF:-1 tvg-id="SbtRj.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SbtRj.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT RJ (ALT 2)
@@ -5811,6 +6369,12 @@ http://srv6.zoeweb.tv:1935/z343-live/stream/playlist.
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91907.ts
 #EXTINF:-1 tvg-id="SbtRs.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SbtRs.br.webp" group-title="TV ABERTA | SBT" tvg-type="live",SBT RS HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91907.ts
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT SP
+https://aovivo.maissbt.com/channel.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT SP
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/782.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="TV ABERTA | SBT" tvg-type="live",SBT SP
+https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-name="CULTURA PA" tvg-logo="http://3.bp.blogspot.com/-qfKzrkmPnFo/XxLot0Cf8LI/AAAAAAAAGoQ/f4-TQf4RNskA_Uc79CCcrVh4LBEbTmxgACK4BGAYYCw/s1600/CULTURA.png" group-title="TV ABERTA | OUTROS" tvg-type="live",CULTURA PA
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/21022.ts
 #EXTINF:-1 tvg-logo="http://3.bp.blogspot.com/-qfKzrkmPnFo/XxLot0Cf8LI/AAAAAAAAGoQ/f4-TQf4RNskA_Uc79CCcrVh4LBEbTmxgACK4BGAYYCw/s1600/CULTURA.png" group-title="TV ABERTA | OUTROS" tvg-type="live",CULTURA PA
@@ -5905,6 +6469,12 @@ http://172.93.110.130:1935/tvalternativa/tvalternativa/playlist.m3u8
 http://api.new.livestream.com/accounts/5381476/events/2395418/live.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGazeta.br.webp" group-title="TV ABERTA | OUTROS" tvg-type="live",TV GAZETA
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67852.ts
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV GAZETA" tvg-logo="http://1.bp.blogspot.com/-iQw-T74c1Is/YBxY2ikKYPI/AAAAAAAAJyA/pFcciwizOj4n9q7qyN2dgv0CrwmnJZfFwCLcBGAsYHQ/s0/GASETA.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV GAZETA
+http://dorencdn.online:80/live/43663121/43491296/1796220.ts
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV GAZETA" tvg-logo="http://1.bp.blogspot.com/-iQw-T74c1Is/YBxY2ikKYPI/AAAAAAAAJyA/pFcciwizOj4n9q7qyN2dgv0CrwmnJZfFwCLcBGAsYHQ/s0/GASETA.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV GAZETA
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1796220.m3u8
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV GAZETA" tvg-logo="http://1.bp.blogspot.com/-iQw-T74c1Is/YBxY2ikKYPI/AAAAAAAAJyA/pFcciwizOj4n9q7qyN2dgv0CrwmnJZfFwCLcBGAsYHQ/s0/GASETA.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV GAZETA
+https://xflex.top/live/14751258/216216216c/1233.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV SENADO HD" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVSenado.br.webp" group-title="TV ABERTA | OUTROS" tvg-type="live",TV SENADO HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/69027.ts
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVSenado.br.webp" group-title="TV ABERTA | OUTROS" tvg-type="live",TV Senado
@@ -5957,6 +6527,54 @@ http://186.219.52.187/tv_justica/index.m3u8
 http://www.tvmpf.mpf.mp.br:1935/event549/event549.stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVJustica.br.webp" group-title="TV ABERTA | OUTROS" tvg-type="live",TV JUSTIÇA
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69907.ts
+#EXTINF:-1 tvg-id="AgroMais.br" group-title="TV ABERTA | OUTROS" tvg-type="live",AgroMais
+http://170.83.16.50/AGRO_MAIS/index.m3u8
+#EXTINF:-1 tvg-id="AgroMais.br" group-title="TV ABERTA | OUTROS" tvg-type="live",AgroMais
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/642.m3u8
+#EXTINF:-1 tvg-id="AgroMais.br" group-title="TV ABERTA | OUTROS" tvg-type="live",AgroMais
+http://dorencdn.online:80/live/43663121/43491296/1783953.ts
+#EXTINF:-1 tvg-id="Futura.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal-Futura.png" group-title="TV ABERTA | OUTROS" tvg-type="live",Futura
+http://170.83.16.50/FUTURA/index.m3u8
+#EXTINF:-1 tvg-id="Futura.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal-Futura.png" group-title="TV ABERTA | OUTROS" tvg-type="live",Futura
+http://186.219.52.187/futura/index.m3u8
+#EXTINF:-1 tvg-id="Futura.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal-Futura.png" group-title="TV ABERTA | OUTROS" tvg-type="live",Futura
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/669.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://i.imgur.com/XqAcHMg.png" group-title="TV ABERTA | OUTROS" tvg-type="live",Rede Brasil
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://i.imgur.com/XqAcHMg.png" group-title="TV ABERTA | OUTROS" tvg-type="live",Rede Brasil
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/758.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://i.imgur.com/XqAcHMg.png" group-title="TV ABERTA | OUTROS" tvg-type="live",Rede Brasil
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/chunklist_w53468055.m3u8
+#EXTINF:-1 tvg-id="Cnt.br" group-title="TV ABERTA | OUTROS" tvg-type="live",CNT
+http://186.219.52.187/cnt/index.m3u8
+#EXTINF:-1 tvg-id="Cnt.br" group-title="TV ABERTA | OUTROS" tvg-type="live",CNT
+http://dorencdn.online:80/live/43663121/43491296/448559.ts
+#EXTINF:-1 tvg-id="Cnt.br" group-title="TV ABERTA | OUTROS" tvg-type="live",CNT
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/448559.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" group-title="TV ABERTA | OUTROS" tvg-type="live",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_b2771072.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" group-title="TV ABERTA | OUTROS" tvg-type="live",Rede Minas
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/766.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" group-title="TV ABERTA | OUTROS" tvg-type="live",Rede Minas
+https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BR/rede_minas_720p_88c1e748.m3u8
+#EXTINF:-1 tvg-id="SESCTV.br" group-title="TV ABERTA | OUTROS" tvg-type="live",SESC TV
+http://186.219.52.187/sesc_tv/index.m3u8
+#EXTINF:-1 tvg-id="TerraViva.br" group-title="TV ABERTA | OUTROS" tvg-type="live",Terra Viva
+http://170.83.16.50/TERRA_VIVA/index.m3u8
+#EXTINF:-1 tvg-id="TerraViva.br" group-title="TV ABERTA | OUTROS" tvg-type="live",Terra Viva
+https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="TerraViva.br" group-title="TV ABERTA | OUTROS" tvg-type="live",Terra Viva
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/803.m3u8
+#EXTINF:-1 tvg-id="TV.Cultura.br" tvg-logo="https://i.imgur.com/xL9QvHp.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="TV.Cultura.br" tvg-logo="https://i.imgur.com/xL9QvHp.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV Cultura
+https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TV.Cultura.br" tvg-logo="https://i.imgur.com/xL9QvHp.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV Cultura
+https://075be83acc04ea2ae3190dc7a55428a8.sv-nl-07-cloudfront-net.lat/stream/a7489070c519a26d7890b46616fe22c1/error.txt
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-logo="https://lut.im/ywPwtyRjKD/3gCocou245KVB3nH.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV Escola
+https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-logo="https://lut.im/ywPwtyRjKD/3gCocou245KVB3nH.png" group-title="TV ABERTA | OUTROS" tvg-type="live",TV Escola
+https://xflex.top/live/14751258/216216216c/2134.ts
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rJUfPW8a5kaFYkxD5kMHi1KC2c.png" group-title="CANAIS 24H" tvg-type="live",24H Dragon Ball
 https://live.lixe.net/hls/g3/Dragon%20Ball%20TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pae6KcXNrqIq9yz0fEoSA6upsbW.png" group-title="CANAIS 24H" tvg-type="live",24H Dragon Ball Z
@@ -6165,6 +6783,12 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-625463563b8ddc0007134aeb.m3u8
 https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BR/mtv_shore_7f3adda2.m3u8
 #EXTINF:-1 tvg-logo="https://goo.gl/D1BeLi" group-title="MÚSICA / MTV" tvg-type="live",TV TOP (03)
 http://stmv1.hostgs.net:1935/jtvmilk/jtvmilk/live.m3u8
+#EXTINF:-1 tvg-id="MusicBoxBrazil.br" group-title="MÚSICA / MTV" tvg-type="live",Music Box Brazil
+https://live.lixe.net/hls/g3/Music%20Box%20Brazil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="MusicBoxBrazil.br" group-title="MÚSICA / MTV" tvg-type="live",Music Box Brazil
+http://dorencdn.online:80/live/43663121/43491296/17564.ts
+#EXTINF:-1 tvg-id="MusicBoxBrazil.br" group-title="MÚSICA / MTV" tvg-type="live",Music Box Brazil
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17564.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/ComedyCentral.br.webp" group-title="OUTROS | COMÉDIA" tvg-type="live",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="67802a22a5d8215f99dcee30" tvg-logo="https://i.imgur.com/HjVEVMJ.png" group-title="OUTROS | COMÉDIA" tvg-type="live",Just for Laughs Gags
