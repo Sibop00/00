@@ -389,13 +389,13 @@ http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/566160.ts
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/566159.ts
 #EXTINF:-1 tvg-id="" tvg-name="US: NFL REPLAY 14 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13831.png?ver=91012" group-title="US | NFL",US: NFL REPLAY 14 HD
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/566158.ts
-#EXTINF:-1 tvg-id="" tvg-name="###### NHL HD/4K ######" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" group-title="US | NHL",###### NHL HD/4K ######
+#EXTINF:-1 tvg-id="" tvg-name="###### NHL HD/4K ######" tvg-logo="" group-title="US | NHL",###### NHL HD/4K ######
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/430407.ts
 #EXTINF:-1 tvg-id="" tvg-name="NHL  |  4K -" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8187.png?ver=79755" group-title="US | NHL",NHL  |  4K -
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1803789.ts
 #EXTINF:-1 tvg-id="" tvg-name="(FLSP 720) |  (2098-12-31 08:04:53)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13726.png?ver=67754" group-title="US | Flo Sports",(FLSP 720) |  (2098-12-31 08:04:53)
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1661029.ts
-#EXTINF:-1 tvg-id="" tvg-name="### DIRTVISION PPV HD/4K ###" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" group-title="US | Supercross/Dirt",### DIRTVISION PPV HD/4K ###
+#EXTINF:-1 tvg-id="" tvg-name="### DIRTVISION PPV HD/4K ###" tvg-logo="" group-title="US | Supercross/Dirt",### DIRTVISION PPV HD/4K ###
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/605364.ts
 #EXTINF:-1 tvg-id="" tvg-name="- NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 720" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="US | Streaming PPV",- NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 720
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1924010.ts
@@ -407,7 +407,7 @@ http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1831593.ts
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1831592.ts
 #EXTINF:-1 tvg-id="" tvg-name="NF: NETFLIX 04 (FHD@60FPS) (LATIN) EVENTS ONLY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14423.png?ver=34634" group-title="US | Streaming PPV",NF: NETFLIX 04 (FHD@60FPS) (LATIN) EVENTS ONLY
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1831591.ts
-#EXTINF:-1 tvg-id="" tvg-name="##### PPV HD/4K #####" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" group-title="US | Streaming PPV",##### PPV HD/4K #####
+#EXTINF:-1 tvg-id="" tvg-name="##### PPV HD/4K #####" tvg-logo="" group-title="US | Streaming PPV",##### PPV HD/4K #####
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/587845.ts
 #EXTINF:-1 tvg-id="" tvg-name="US: BOX OFFICE HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="US | Streaming PPV",US: BOX OFFICE HD
 http://pro.8k-ksa.com/live/b044f3cbe4e/39419c7974/1055644.ts
